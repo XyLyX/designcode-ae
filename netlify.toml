@@ -119,3 +119,8 @@
 
 # redeploy trigger: 2026-09-12 (Netlify GitHub App repo access was missing designcode-ae; re-added)
 # access verified working: 2026-09-12T19:47:35Z
+
+[[redirects]]
+  from = "/insights/the-grounds-wellness-led-residential-design"
+  to = "/articles/the-grounds-wellness-led-residential-design.html"
+  status = 200
