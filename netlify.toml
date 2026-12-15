@@ -124,3 +124,18 @@
   from = "/insights/the-grounds-wellness-led-residential-design"
   to = "/articles/the-grounds-wellness-led-residential-design.html"
   status = 200
+
+[[redirects]]
+  from = "/insights/arabian-hills-estate"
+  to = "/insights/arabian-hills-estate/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/d6-designs"
+  to = "/d6-designs/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/d6-designs/arabian-hills-estate"
+  to = "/d6-designs/arabian-hills-estate/index.html"
+  status = 200
